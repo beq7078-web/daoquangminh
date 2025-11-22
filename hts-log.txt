@@ -1,0 +1,32 @@
+HTTrack3.49-2+htsswf+htsjava launched on Sat, 22 Nov 2025 11:47:06 at https://centariverside.com/ +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "en, *" https://centariverside.com/ -O1 "C:\My Web Sites\bds-web" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+11:48:43	Error: 	"Method Not Allowed" (405) at link https://centariverside.com/xmlrpc.php (from https://centariverside.com/)
+11:48:47	Error: 	"Not Found" (404) at link https://centariverside.com/admin-ajax.php (from https://centariverside.com/)
+11:48:50	Error: 	"Bad Request" (400) at link https://www.googletagmanager.com/gtm.js?id= (from https://centariverside.com/)
+11:50:21	Error: 	"Not Found" (404) at link https://centariverside.com/dang-ky-thong-tin (from https://centariverside.com/)
+11:50:24	Error: 	"Not Found" (404) at link https://centariverside.com/wp-content/themes/flatsome-child/js/popup-marker.js?ver=1.0 (from https://centariverside.com/)
+11:50:29	Warning: 	Moved Permanently for https://centariverside.com/?p=2
+11:50:29	Warning: 	File has moved from https://centariverside.com/?p=2 to https://centariverside.com/thank-you/
+11:50:29	Error: 	"Not Found" (404) at link https://centariverside.com/thank-you/admin-ajax.php (from https://centariverside.com/thank-you/)
+11:50:29	Error: 	"Not Found" (404) at link https://centariverside.com/signals/config/ (from https://connect.facebook.net/en_US/fbevents.js)
+11:50:29	Error: 	"Not Found" (404) at link https://centariverside.com/a (from https://connect.facebook.net/en_US/fbevents.js)
+11:50:29	Error: 	"Not Found" (404) at link https://centariverside.com/signals/plugins/ (from https://connect.facebook.net/en_US/fbevents.js)
+11:50:29	Error: 	"Not Found" (404) at link https://centariverside.com/schema.org/ (from https://connect.facebook.net/en_US/fbevents.js)
+11:50:29	Error: 	"Not Found" (404) at link https://centariverside.com/b.resolvedLink (from https://connect.facebook.net/en_US/fbevents.js)
+11:50:29	Error: 	"Not Found" (404) at link https://centariverside.com/d (from https://connect.facebook.net/en_US/fbevents.js)
+11:50:29	Error: 	"Not Found" (404) at link https://centariverside.com/signals/iwl.js (from https://connect.facebook.net/en_US/fbevents.js)
+11:50:29	Error: 	"Not Found" (404) at link https://centariverside.com/signals/iwl.js?pixel_id= (from https://connect.facebook.net/en_US/fbevents.js)
+11:50:29	Error: 	"Not Found" (404) at link https://centariverside.com/c.dl (from https://connect.facebook.net/en_US/fbevents.js)
+11:50:29	Error: 	"Not Found" (404) at link https://centariverside.com/c.rl (from https://connect.facebook.net/en_US/fbevents.js)
+11:50:29	Error: 	"Not Found" (404) at link https://centariverside.com/wp-content/themes/flatsome-child/fonts/slick.eot (from https://centariverside.com/wp-content/themes/flatsome-child/slick-theme.css)
+11:50:29	Error: 	"Not Found" (404) at link https://centariverside.com/wp-content/themes/flatsome-child/fonts/slick.eot? (from https://centariverside.com/wp-content/themes/flatsome-child/slick-theme.css)
+11:50:29	Error: 	"Not Found" (404) at link https://centariverside.com/wp-content/themes/flatsome-child/fonts/slick.svg (from https://centariverside.com/wp-content/themes/flatsome-child/slick-theme.css)
+
+HTTrack Website Copier/3.49-2 mirror complete in 3 minutes 23 seconds : 137 links scanned, 115 files written (37153011 bytes overall) [36094322 bytes received at 177804 bytes/sec], 3480179 bytes transferred using HTTP compression in 68 files, ratio 22%, 5.1 requests per connection
+(19 errors, 2 warnings, 0 messages)
